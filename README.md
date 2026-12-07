@@ -1,8 +1,10 @@
 # arka-auth
 
-**Identity service** for Arka — a B2B technology distribution platform. Owns authentication, authorization, and user identity.
+**Identity service** for Arka — a platform for a B2B distributor of tech products. Owns authentication, authorization, and user identity.
 
-> This service is one half of the Arka system. For the full architecture (service boundaries, event-driven flow, infra, diagrams), see the [system-level documentation](#) and the sibling repo, [`arka-core`](#).
+**For more information about this project visit**  [arkadistributions.co](https://docs.arkadistributions.co/)
+
+> This service is one half of the Arka system. For the full architecture (service boundaries, event-driven flow, infra, diagrams), see the [system-level documentation](#) and the sibling repo, [`arka-core`](https://github.com/Davyd17/back-arka-core.git).
 
 ---
 
@@ -84,9 +86,9 @@ JUnit 5, Mockito, AssertJ for domain/use case tests; Testcontainers (Postgres) f
 
 ## API Documentation
 
-- **Swagger UI:** `/auth/docs` *(kept separate from the versioned API path)*
-- **Postman collection:** [link](#)
-- **Full system docs:** [landing page](#)
+- **Swagger UI:** (Arka Auth API Docs)[https://api.arkadistributions.co/swagger-ui/index.html?urls.primaryName=auth-service]
+- **Postman collection:** [link](https://www.postman.com/appi-team-1046/back-arka)
+- **Full system docs:** [landing page](https://docs.arkadistributions.co/)
 
 ---
 
